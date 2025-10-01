@@ -50,4 +50,6 @@ or :
 or (Ubuntu 20.04) : 
 - /opt/pulsesecure/bin/pulselauncher -U https://domicile.ifremer.fr/vpn -r VPN-Ifremer -u your_extranet_login
 
+You should be connected and able to access https://amrit-dashboard.isival.ifremer.fr/ ! 
+
 Ctrl + c to end VPN connection.
