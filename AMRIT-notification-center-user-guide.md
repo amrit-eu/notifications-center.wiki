@@ -1,6 +1,6 @@
 # Introduction and intranet requirements
 
-## Feedback reporting
+## Feedback reporting - Testing phase goals
 The goal of this beta testing phase is to allow partners to consult existing operational alerts, act on alerts and manage emails notifications using the AMRIT Dashboard.
 
 We would need feedback on all parts of the system, including: alert format (are any attributes missing?), the alerts dashboard user experience, managing subscriptions, etc.
