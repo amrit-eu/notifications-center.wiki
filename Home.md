@@ -25,3 +25,5 @@ From [Ifremer website](https://cloud.ifremer.fr/index.php/s/WC9GArY8Eo51yZE), yo
 - Windows 64 bits : PulseSecure.x64.msi
 - Mac OS X 64 bits : PulseSecure.dmg
 - Linux : Package amd/deb : pulsecure_<version>_amd64.deb / Package rpm : pulsecure_<version>_x86_64.rpm
+
+YOu can follow the [editor manual](https://help.ivanti.com/ps/help/en_US/ISAC/vNow/linux-qsg/installing-client.htm) to install it. Be aware of [special requirements](https://forums.ivanti.com/s/article/isac-client-support-ubuntu-2404?language=en_US) for Ubuntu 24.04.
