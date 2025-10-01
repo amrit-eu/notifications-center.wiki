@@ -14,3 +14,5 @@ This step will be necessary until the system has been publicly deployed. Only id
 You need to use VPN Ifremer Ivanti Secure Access.
 
 [List of platform](https://help.ivanti.com/ps/help/en_US/ISAC/22.X/spg-22.X/platform-and-browser-compatibility.htm)(OS/browser) compatible with Ivanti.
+## download and install ivanti
+From [Ifremer website](https://cloud.ifremer.fr/index.php/s/WC9GArY8Eo51yZE), you can download the Ivanti Secure Access client :
