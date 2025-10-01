@@ -1,6 +1,6 @@
-# Welcome to the notifications-center-docs wiki!
+# Introduction and intranet requirements
 
-# Feedback reporting
+## Feedback reporting
 The goal of this beta testing phase is to allow partners to consult existing operational alerts, act on alerts and manage emails notifications using the AMRIT Dashboard.
 
 We would need feedback on all parts of the system, including: alert format (are any attributes missing?), the alerts dashboard user experience, managing subscriptions, etc.
@@ -14,7 +14,7 @@ You can also send an email to :
 
 Note that only a set of pre-defined alerts (and alerts severity) from Argo floats are published on this system for the moment. Please contact us should you envisage other alerts could be provided by your institute. This could concern other platforms, data quality, etc.
 
-# Connection to Ifremer ‘s intranet
+## Connection to Ifremer ‘s intranet
 This step will be necessary until the system has been publicly deployed. Only identified users can connect to Ifremer's intranet.
 
 You need to use VPN Ifremer Ivanti Secure Access.
@@ -27,7 +27,7 @@ From [Ifremer website](https://cloud.ifremer.fr/index.php/s/WC9GArY8Eo51yZE), yo
 - Linux : Package amd/deb : pulsecure_<version>_amd64.deb / Package rpm : pulsecure_<version>_x86_64.rpm
 
 You can follow the [editor manual](https://help.ivanti.com/ps/help/en_US/ISAC/vNow/linux-qsg/installing-client.htm) to install it. Be aware of [special requirements](https://forums.ivanti.com/s/article/isac-client-support-ubuntu-2404?language=en_US) for Ubuntu 24.04.
-## VPN configuration and connection with WINDOWS/MAC
+### VPN configuration and connection with WINDOWS/MAC
 - Start Ivanti Secure Access client
 - Add a new connection with the "+" and write the server's URL : https://domicile.ifremer.fr/vpn
 - Click "Add", then "Connexion" 
@@ -40,7 +40,7 @@ You can follow the [editor manual](https://help.ivanti.com/ps/help/en_US/ISAC/vN
 <img width="496" height="171" alt="image" src="https://github.com/user-attachments/assets/00d1100d-6041-4575-88f7-230b1976467b" />
 
 At the end of use click "disconnect"
-## VPN configuration and connection with LINUX
+### VPN configuration and connection with LINUX
 Under Linux, you can set up the VPN from the command line or via a graphical interface similar to the Windows/Mac mode.
 
 Command line (depending on OS) :  
