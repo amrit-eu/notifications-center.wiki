@@ -89,7 +89,7 @@ You can :
 - <img width="27" height="27" alt="image" src="https://github.com/user-attachments/assets/1996e654-386f-4fc1-8d1f-eb6a00c33765" /> **Unacknowledge and alert**.
 - <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/9e2b3c57-6686-4ddd-a6d9-3a8a28d4d149" /> **Add a note** : leave one or several short comments about the alert, its status, or your actions (e.g. float with low battery added to the recovery webpage).
 - <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/ec6b4a4e-04b5-4fd1-85fc-f92040d2e952" /> **Close** : It is not an alert anymore (has been treated or not relevant anymore). If the same alert (resource/WMO – event) is received again, **it will be considered as a new alert**. hence a new email will be sent.
-- <img width="28" height="27" alt="image" src="https://github.com/user-attachments/assets/05ff2ec0-0a26-4bbd-b625-d76668710b67" /> **Delete **: The alert is archived and will no longer be accessible.
+- <img width="28" height="27" alt="image" src="https://github.com/user-attachments/assets/05ff2ec0-0a26-4bbd-b625-d76668710b67" /> **Delete** : The alert is archived and will no longer be accessible.
 
 # Manage subscriptions for email notifications
 On the My subscriptions menu, users can manage their subscriptions and choose whether they want to receive an email when a new alert is received.
