@@ -58,6 +58,8 @@ On the Dashboard click the "Login" button at the top-right of the screen and Log
 
 <img width="330" height="452" alt="image" src="https://github.com/user-attachments/assets/7d5bcfa1-1c36-42ae-8db3-8e02c6b407af" />
 
+Google and Github Sign-in are not working yet. Same for the "forgot password" menu.
+
 # Consult alerts
 All alert history can be viewed and filtered on the Alert table menu.
 
