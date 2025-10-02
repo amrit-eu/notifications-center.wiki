@@ -7,11 +7,6 @@ We would need feedback on all parts of the system, including: alert format (are 
 
 Please report your feedback on the notification center here : https://github.com/orgs/amrit-eu/projects/2 
 
-You can also send an email to : 
--	[Yvan.lubac@euro-argo.eu](mailto:Yvan.lubac@euro-argo.eu)
--	[Romain.cancouet@euro-argo.eu](mailto:Romain.cancouet@euro-argo.eu)
--	[tlatter@wmo.int](mailto:tlatter@wmo.int)
-
 Note that only a set of pre-defined alerts (and alerts severity) from Argo floats are published on this system for the moment. Please contact us should you envisage other alerts could be provided by your institute. This could concern other platforms, data quality, etc.
 
 ## Connection to Ifremer ‘s intranet
