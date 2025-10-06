@@ -5,7 +5,7 @@ The goal of this beta testing phase is to allow partners to consult existing ope
 
 We would need feedback on all parts of the system, including: alert format (are any attributes missing?), the alerts dashboard user experience, managing subscriptions, etc.
 
-Please report your feedback on the notification center here : https://github.com/orgs/amrit-eu/projects/2 
+Please report your feedback on the notification center here : https://github.com/amrit-eu/notifications-center/issues 
 
 Or you can send email to Romain.
 
