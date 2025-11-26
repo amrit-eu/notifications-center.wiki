@@ -56,9 +56,9 @@ Once connected to Ifremer's intranet, go with your browser to [AMRIT Boards](htt
 
 On the Dashboard click the "Login" button at the top-right of the screen and Login with your **Oceanops account** (not the same as the Ivanti credentials!).
 
-<img width="330" height="452" alt="image" src="https://github.com/user-attachments/assets/7d5bcfa1-1c36-42ae-8db3-8e02c6b407af" />
+<img width="528" height="678" alt="image" src="https://github.com/user-attachments/assets/7df859cd-aa59-465b-953e-11327f81b4e0" />
 
-Google and Github Sign-in are not working yet. Same for the "forgot password" menu.
+From this menu you can also create an oceanops account (will be available only in this validation environment) or change your password. 
 
 # Consult alerts
 All alert history can be viewed and filtered on the Alert table menu.
