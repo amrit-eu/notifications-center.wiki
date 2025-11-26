@@ -76,6 +76,11 @@ All alert history can be viewed and filtered on the Alert table menu.
 <img width="40" height="38" alt="image" src="https://github.com/user-attachments/assets/1dd7ccc8-3538-4e34-aa24-05f9367f7bd1" />
   : You can expand an alert to have more informations on it.
 
+You can also click on an alert row to access to a page showing these alert's details : 
+
+<img width="1797" height="1027" alt="image" src="https://github.com/user-attachments/assets/8548f467-61c9-4655-9004-d39651e8fda8" />
+
+
 # Act on alerts
 To act on alert you must be connected with your Oceanops account. Please ask Thomas Latter [tlatter@wmo.int](mailto:tlatter@wmo.int) if you have any issue with your Oceanops account.
 
