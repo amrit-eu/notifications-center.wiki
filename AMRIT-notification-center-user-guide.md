@@ -1,5 +1,7 @@
 # Introduction
 
+[Go to "Note for Argo operators" section](#Note-for-Argo-operators)
+
 The Horizon Europe [AMRIT](https://www.amritproject.eu/) project has enabled the development of **a multidirectional notification centre, centralising and relaying metadata, data and technical alerts to network operators.** 
 It works on the principle of **“publish/subscribe” protocols for users**. Available alerts/notifications are made searchable through a catalogue (with filters). A dashboard is used to consult alerts history and manage subscriptions. 
 
@@ -91,31 +93,14 @@ Click the “**Add subscription**” button and choose an alert category. You ca
 
 <img width="949" height="100" alt="image" src="https://github.com/user-attachments/assets/4f80d742-1851-4d72-86f1-bcf06f52a4f5" />
 
+# Available notifications
+
 For the moment, **only Argo platform alerts are available and are in the Operations alerts / Technical issue category**. So, to be sure to received it, you need to create a subscription with **Topic = Operation alerts** or **Topic = Technical issue**.
 
-The Argo floats’s alerts and associated severity currently send to the system are : 
-Severity | Event | Category
--- | -- | --
-minor | FLAG_MissingCycle_LOGICAL | Operation alerts / Technical issue
-major | FLAG_MissingVerticalProfile_LOGICAL | Operation alerts / Technical issue
-critical | FLAG_VoltageDrop_LOGICAL | Operation alerts > Technical   issue > Battery issue
-warning | FLAG_SUPRAHydraulicAlert_LOGICAL | Operation alerts / Technical issue
-critical | FLAG_FloatDriftAtSurface_LOGICAL | Operation alerts / Technical issue
-critical | FLAG_FloatInEOL_LOGICAL | Operation alerts / Technical issue
-trace | FLAG_GpsValidFix_LOGICAL | Operation alerts / Technical issue
-major | FLAG_EmergencyAscent_LOGICAL | Operation alerts / Technical issue
-informational | FLAG_FalseGrounding_LOGICAL | Operation alerts / Technical issue
-  |   |  
-critical | TECH_FLAG_EndOfLifeAlarm_LOGICAL | Operation alerts / Technical issue
-minor | TECH_FLAG_FileFailureAlarm_LOGICAL | Operation alerts / Technical issue
-trace | TECH_FLAG_GPSFailureAlarm_LOGICAL | Operation alerts / Technical issue
-informational | TECH_FLAG_PowerOnAlarm_LOGICAL | Operation alerts / Technical issue
-major | TECH_FLAG_PressureSwitchFailureAlarm_LOGICAL | Operation alerts / Technical issue
-critical | TECH_CLOCK_EndOfLifeAlarm_YYYYMMDDHHMMSS | Operation alerts / Technical issue
+The Argo floats’s alerts and associated severity currently sent to the system can be found in [this file](https://github.com/user-attachments/files/26248435/AMRIT_alerta_fleetmonitoring.xlsx). Please contact _Romain_ for more infomation.
 
 
-
-# Quick Start for Argo operators
+# Note for Argo operators
 The fleetmonitoring web interface displays some technical alerts on Argo floats, computed at Coriolis data centre. Our aim with this notification centre is to inform Argo operators in near-real time about most critical alerts triggered on their floats, so appropriate actions or technical investigations could happen, if applicable. It also offers the possibility to be informed by email, acknowledge alerts or a leave a note on a float.
 
 Romain’s recommendation for testing would be for you to subscribe only to alerts from “Technical issue”, Country = “Your country”, and minimum Severity = major or critical. You can also subscribe to all alerts from a specific WMO if you wish.
@@ -124,6 +109,7 @@ It is expected you would receive less than 5-10 alerts a month.
 
 THANK YOU FOR YOUR HELP in designing this notification centre that will be used to manage Argo floats alerts, QC feedback, FileChecker rejections, EEZ warnings and more.
 
+# Funding
 
 > [!IMPORTANT] 
 > AMRIT is funded by the European Union’s Horizon Europe INFRA 2023-DEV-01 Programme under Grant Agreement No. 101132013. The information and views of this website lie entirely with the authors. The European Commission is not responsible for any use that may be made of the information it contains. 
