@@ -54,9 +54,8 @@ All alerts history can be viewed and filtered from the INBOX table menu:
 
 <img width="254" height="471" alt="image" src="https://github.com/user-attachments/assets/8c8cf84a-2fdd-4bf7-a191-3b99aba93239" />
 
-<img width="40" height="38" alt="image" src="https://github.com/user-attachments/assets/1dd7ccc8-3538-4e34-aa24-05f9367f7bd1" />
 
-You can expand an alert to have more information on it.
+<img width="40" height="38" alt="image" src="https://github.com/user-attachments/assets/1dd7ccc8-3538-4e34-aa24-05f9367f7bd1" /> : You can expand an alert to have more information on it.
 
 You can also click on an alert row to access to a page describing the alert's details: 
 
@@ -65,7 +64,7 @@ You can also click on an alert row to access to a page describing the alert's de
 
 
 ## Actions on alerts
-To be able to act on alerts you must be connected with your OceanOPS account. Please ask Thomas Latter [tlatter@wmo.int](mailto:tlatter@wmo.int) if you have any issue with your OceanOPS account.
+To be able to act on alerts you must be connected with your OceanOPS account and given special rights. Please ask Thomas Latter [tlatter@wmo.int](mailto:tlatter@wmo.int) if you have any issue with your OceanOPS account.
 
 You have to select one or multiple alerts to be able to act on them:
 <img width="1050" height="260" alt="image" src="https://github.com/user-attachments/assets/eb4c395c-088a-4c01-b950-c9a88a68052a" />
@@ -76,7 +75,7 @@ You can :
 - <img width="27" height="27" alt="image" src="https://github.com/user-attachments/assets/1996e654-386f-4fc1-8d1f-eb6a00c33765" /> **Unacknowledge an alert**.
 - <img width="30" height="30" alt="image" src="https://github.com/user-attachments/assets/9e2b3c57-6686-4ddd-a6d9-3a8a28d4d149" /> **Add a note** : leave one or several short comments about the alert, its status, or your actions (e.g. float with low battery added to the recovery webpage).
 - <img width="34" height="34" alt="image" src="https://github.com/user-attachments/assets/ec6b4a4e-04b5-4fd1-85fc-f92040d2e952" /> **Close** : It is not considered an alert anymore (has been treated or not relevant anymore). If the same alert (resource/WMO – event) is received again, **it will be considered as a new alert**. hence a new email will be sent.
-- <img width="28" height="27" alt="image" src="https://github.com/user-attachments/assets/05ff2ec0-0a26-4bbd-b625-d76668710b67" /> **Delete** : The alert is archived and will no longer be accessible.
+- <img width="28" height="27" alt="image" src="https://github.com/user-attachments/assets/05ff2ec0-0a26-4bbd-b625-d76668710b67" /> **Delete** : The alert is deleted from database and will no longer be accessible. Only some admin user can delete alerts.
 
 > [!NOTE]
 > We consider **Close** is the appropriated action in most cases
