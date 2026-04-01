@@ -64,7 +64,7 @@ You can also click on an alert row to access to a page describing the alert's de
 
 
 ## Actions on alerts
-To be able to act on alerts you must be connected with your OceanOPS account and special rights given. Please ask Thomas Latter [tlatter@wmo.int](mailto:tlatter@wmo.int) if you have any issue with your OceanOPS account.
+To be able to act on alerts you must be connected with your OceanOPS account and special rights given. Please ask Thomas Latter [tlatter@wmo.int](mailto:tlatter@wmo.int) to activate the "alert_editor" role on your oceanops account and be able to act on alerts.
 
 You have to select one or multiple alerts to be able to act on them:
 <img width="1050" height="260" alt="image" src="https://github.com/user-attachments/assets/eb4c395c-088a-4c01-b950-c9a88a68052a" />
