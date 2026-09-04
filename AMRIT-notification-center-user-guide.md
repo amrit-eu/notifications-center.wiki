@@ -96,7 +96,8 @@ Click the “**Add subscription**” button and choose an alert category. You ca
 
 For the moment, **only Argo platform alerts are available**. So, to be sure to received it, you need to create a subscription with the right topic.
 
-The Argo floats’s alerts and associated category and severity currently sent to the system can be found in [this file](https://github.com/user-attachments/files/31555744/AMRIT_Event-catalogue.xlsx).
+The Argo floats’s alerts and associated category and severity currently sent to the system can be found in [this file](https://github.com/user-attachments/files/31830116/AMRIT_Event-catalogue.xlsx)
+
  Please contact _Romain_ for more infomation.
 The catalogue is reproduced here : 
 | Category | Name | Description | Severity | Value | Origin | Frequency | Timeout |
@@ -131,7 +132,8 @@ The catalogue is reproduced here :
 | Deployment or Retrieval | Note_For_Recovery | This alert is sent when an user add a note on a float on the https://floatrecovery.euro-argo.eu/ website | informational | Content of the user note | https://floatrecovery.euro-argo.eu/ | Triggered when an user write a note | 1 day |
 | EEZ | Float_Approaching_EEZ_[Country]_ARV | Any type of float approaching the EEZ of certain countries. The severity of this alert depends on the distance to the EEZ. Countries concerned: Ecuador, Greece, Turkey, Tunisia, Chile, Russian Federation, China, Brazil, India, Argentina, Egypt, Peru. | critical if within the EEZ, major if distance to EEZ < 50 NM, minor if distance between 50 and 100 NM, normal (= closure of any pre-existing alert) if distance > 100 NM. | Distance in NM to EEZ | Oceanops | distance to EEZ is computed every day for floats that have transmitted during the past 3 days | 3 years |
 | EEZ | Float_Inside_EEZ_[Country]_NARV | Floats measuring "non-IOC" variables that are inside any EEZ | critical | Last observation date | Oceanops | distance to EEZ is computed every day for floats that have transmitted during the past 3 days | 3 years |
-| Icing | FLOAT_APPROACH_ICE | Any type of float approaching the ice cover. The severity of this alert depends on the distance to ice cover. A daily product from https://usicecenter.gov/Products is used (the "Overlay - vector analysis separating ice and no ice" shapefile for Arctic and Antarctic) to compute the distance between the float and the nearest polygon. | critical if within the ice cover, major if distance to ice < 50 NM, minor if distance between 50 and 100 NM, normal (= closure of any pre-existing alert) if distance >= 100 NM. No alert if distance > 150 NM. | Distance in NM to nearest ice. | Oceanops | distance to ice is computed every day for floats that have transmitted during the past 3 days | 3 months |
+| Icing | FLOAT_APPROACH_ICE | Any type of float approaching the ice cover. The severity of this alert depends on the distance to ice cover.
+The Arctic and Antarctic daily shapefile - "Overlay" product from U.S. National Ice Center Products (https://usicecenter.gov/Products/ArcticData) is used to compute the distance between the float and the nearest polygon. | Distance in NM to nearest ice. | Oceanops | distance to ice is computed every day for floats that have transmitted during the past 3 days | 3 months |
 
 # Note for Argo operators
 The fleetmonitoring web interface displays some technical alerts on Argo floats, computed at Coriolis data centre. Our aim with this notification centre is to inform Argo operators in near-real time about most critical alerts triggered on their floats, so appropriate actions or technical investigations could happen, if applicable. It also offers the possibility to be informed by email, acknowledge alerts or a leave a note on a float.
