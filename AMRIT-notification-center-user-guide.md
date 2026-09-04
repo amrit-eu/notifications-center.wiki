@@ -96,7 +96,7 @@ Click the “**Add subscription**” button and choose an alert category. You ca
 
 For the moment, **only Argo platform alerts are available**. So, to be sure to received it, you need to create a subscription with the right topic.
 
-The Argo floats’s alerts and associated category and severity currently sent to the system can be found in [this file](https://github.com/user-attachments/files/31830116/AMRIT_Event-catalogue.xlsx)
+The Argo floats’s alerts and associated category and severity currently sent to the system can be found in [this file](https://github.com/user-attachments/files/31830199/AMRIT_Event-catalogue.xlsx)
 
  Please contact _Romain_ for more infomation.
 The catalogue is reproduced here : 
